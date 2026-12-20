@@ -1171,10 +1171,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/battlefield-1\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Battlefield 3 - V 1.4.0 / Build 3653",
+      "title": "Battlefield 3 - Build 27127625",
       "uris": [],
-      "uploadDate": "2026-12-08T01:30:00Z",
-      "fileSize": "13.9 GB",
+      "uploadDate": "2026-12-19T21:47:37Z",
+      "fileSize": "42.4 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/battlefield-3\">Website with instructions for launching the game</a>"
     },
     {
@@ -2186,10 +2186,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/carx-drift-racing-online-2\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "CarX Street - V 1.16.1 / Build 26481722",
+      "title": "CarX Street - V 1.17.0 / Build 26571797",
       "uris": [],
-      "uploadDate": "2026-11-07T08:12:47Z",
-      "fileSize": "18.1 GB",
+      "uploadDate": "2026-12-19T21:46:38Z",
+      "fileSize": "17.8 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/carx-street\">Website with instructions for launching the game</a>"
     },
     {
@@ -3516,6 +3516,13 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/detroit-become-human\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "Deus Ex: Game of the Year Edition - V 1.112fm / Build 26103731",
+      "uris": [],
+      "uploadDate": "2026-12-20T02:00:00Z",
+      "fileSize": "0.4 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/deus-ex-game-of-the-year-edition\">Website with instructions for launching the game</a>"
+    },
+    {
       "title": "Deus Ex: Human Revolution - V 2.0.0.0 / Build 25195568",
       "uris": [],
       "uploadDate": "2026-07-15T01:00:00Z",
@@ -4174,10 +4181,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/dumpster-gang\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Dune: Awakening - V 1.6.0.2 / Build 27266222",
+      "title": "Dune: Awakening - V 1.6.05.0 / Build 27443598",
       "uris": [],
-      "uploadDate": "2026-12-10T15:07:47Z",
-      "fileSize": "37.5 GB",
+      "uploadDate": "2026-12-19T21:46:43Z",
+      "fileSize": "37.4 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/dune-awakening\">Website with instructions for launching the game</a>"
     },
     {
@@ -4307,10 +4314,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/e-shop-tycoon\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "EA SPORTS College Football 27 - V 1.0.141.32037 / Build 6444206",
+      "title": "EA SPORTS College Football 27 - V 1.0.141.55564 / Build 6444206",
       "uris": [],
-      "uploadDate": "2026-11-19T12:03:05Z",
-      "fileSize": "45.5 GB",
+      "uploadDate": "2026-12-19T21:46:50Z",
+      "fileSize": "45.6 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/ea-sports-college-football-27\">Website with instructions for launching the game</a>"
     },
     {
@@ -10320,9 +10327,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/pc-tycoon-2\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "PEAK - V 3.1.0 / Build 26542162",
+      "title": "PEAK - V 3.2.0 / Build 20229486",
       "uris": [],
-      "uploadDate": "2026-11-10T07:42:09Z",
+      "uploadDate": "2026-12-19T21:46:58Z",
       "fileSize": "12.3 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/peak\">Website with instructions for launching the game</a>"
     },
@@ -11846,10 +11853,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/scps-5k\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Scrap Mechanic - V 1.0.7a / Build 26437602",
+      "title": "Scrap Mechanic - V 1.1.0 / Build 26437602",
       "uris": [],
-      "uploadDate": "2026-11-17T11:48:57Z",
-      "fileSize": "11.8 GB",
+      "uploadDate": "2026-12-19T21:46:23Z",
+      "fileSize": "11.7 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/scrap-mechanic\">Website with instructions for launching the game</a>"
     },
     {
@@ -11974,7 +11981,7 @@
     {
       "title": "Session: Skate Sim - Build 25126913",
       "uris": [],
-      "uploadDate": "2026-11-09T10:50:25Z",
+      "uploadDate": "2026-12-19T21:47:21Z",
       "fileSize": "8.5 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/session-skate-sim\">Website with instructions for launching the game</a>"
     },
@@ -12005,6 +12012,13 @@
       "uploadDate": "2026-03-16T08:55:56Z",
       "fileSize": "52.1 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/shadow-of-the-tomb-raider\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Shadow Warrior - Build 660323",
+      "uris": [],
+      "uploadDate": "2026-12-20T02:30:00Z",
+      "fileSize": "19.1 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/shadow-warrior\">Website with instructions for launching the game</a>"
     },
     {
       "title": "Shadows of Doubt - Build 26483926",
@@ -13519,6 +13533,13 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/tainted-grail-the-fall-of-avalon\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "Tales from the Borderlands - Build 6086951",
+      "uris": [],
+      "uploadDate": "2026-12-20T01:30:00Z",
+      "fileSize": "7.5 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/tales-from-the-borderlands\">Website with instructions for launching the game</a>"
+    },
+    {
       "title": "Tales of Arise - Build 12823607",
       "uris": [],
       "uploadDate": "2026-03-10T08:15:50Z",
@@ -14051,10 +14072,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/the-hungry-lamb-traveling-in-the-late-ming-dynasty\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "The Hunter: Call of the Wild - V 9.3.1 / Build 26051119",
+      "title": "The Hunter: Call of the Wild - V 9.4.1 / Build 21719728",
       "uris": [],
-      "uploadDate": "2026-10-31T12:19:14Z",
-      "fileSize": "79.1 GB",
+      "uploadDate": "2026-12-19T21:46:18Z",
+      "fileSize": "80.8 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/the-hunter-call-of-the-wild\">Website with instructions for launching the game</a>"
     },
     {
@@ -15339,10 +15360,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/unharvest\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Universe Sandbox - V 36.4.4 / Build 26623655",
+      "title": "Universe Sandbox - V 36.5.2 / Build 27150024",
       "uris": [],
-      "uploadDate": "2026-11-17T11:48:44Z",
-      "fileSize": "2.1 GB",
+      "uploadDate": "2026-12-19T21:46:34Z",
+      "fileSize": "2 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/universe-sandbox\">Website with instructions for launching the game</a>"
     },
     {
@@ -15855,6 +15876,13 @@
       "uploadDate": "2026-08-14T00:00:00Z",
       "fileSize": "2.1 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/who-s-at-the-door\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Who's Your Daddy - V 2.0.0 / Build 21719728",
+      "uris": [],
+      "uploadDate": "2026-12-20T01:00:00Z",
+      "fileSize": "3.5 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/who-s-your-daddy\">Website with instructions for launching the game</a>"
     },
     {
       "title": "Wicked Seed - Build 26083939",
