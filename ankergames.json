@@ -1850,6 +1850,13 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/brutal-legend\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "BRUTALISTICK VR - Build 24736798",
+      "uris": [],
+      "uploadDate": "2026-12-25T02:00:00Z",
+      "fileSize": "1.5 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/brutalistick-vr\">Website with instructions for launching the game</a>"
+    },
+    {
       "title": "Buckshot Roulette - V 2.2.0.6 / Build 25172482",
       "uris": [],
       "uploadDate": "2026-08-27T10:10:04Z",
@@ -2132,7 +2139,7 @@
     {
       "title": "Car Dealer Simulator - V 0.1.0.0 5272 / Build 27417277",
       "uris": [],
-      "uploadDate": "2026-12-24T11:52:57Z",
+      "uploadDate": "2026-12-25T09:12:42Z",
       "fileSize": "19.9 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/car-dealer-simulator\">Website with instructions for launching the game</a>"
     },
@@ -2188,7 +2195,7 @@
     {
       "title": "CarX Drift Racing Online - V 2.29.0 / Build 26542938",
       "uris": [],
-      "uploadDate": "2026-12-24T11:50:00Z",
+      "uploadDate": "2026-12-25T08:56:58Z",
       "fileSize": "5.7 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/carx-drift-racing-online\">Website with instructions for launching the game</a>"
     },
@@ -3376,9 +3383,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/deathloop\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "DeCube - V 2026.12.24.2 / Build 27009439",
+      "title": "DeCube - V 2026.12.25.1 / Build 27009439",
       "uris": [],
-      "uploadDate": "2026-12-24T09:41:14Z",
+      "uploadDate": "2026-12-25T08:48:54Z",
       "fileSize": "0.3 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/decube\">Website with instructions for launching the game</a>"
     },
@@ -3397,9 +3404,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/deep-rock-galactic\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Deep Rock Galactic: Rogue Core - V 0.4.165890.0 / Build 26107973",
+      "title": "Deep Rock Galactic: Rogue Core - V 0.4.172523.0 / Build 27034785",
       "uris": [],
-      "uploadDate": "2026-11-20T13:07:00Z",
+      "uploadDate": "2026-12-25T08:02:15Z",
       "fileSize": "3.5 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/deep-rock-galactic-rogue-core\">Website with instructions for launching the game</a>"
     },
@@ -4048,10 +4055,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/dragonsword-awakening\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "DrainSim - V 6.5.6.17 / Build 26007883",
+      "title": "DrainSim - V 0.5.2.01 / Build 26007883",
       "uris": [],
-      "uploadDate": "2026-11-09T10:33:59Z",
-      "fileSize": "16.9 GB",
+      "uploadDate": "2026-12-25T07:28:24Z",
+      "fileSize": "17.1 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/drainsim\">Website with instructions for launching the game</a>"
     },
     {
@@ -4190,8 +4197,8 @@
     {
       "title": "Duelist: Idle Expedition - V 1.5.0 / Build 24996315",
       "uris": [],
-      "uploadDate": "2026-12-24T10:39:52Z",
-      "fileSize": "0.3 GB",
+      "uploadDate": "2026-12-25T08:49:03Z",
+      "fileSize": "0.2 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/duelist-idle-expedition\">Website with instructions for launching the game</a>"
     },
     {
@@ -4216,10 +4223,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/dune-spice-wars\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Dungeon Settlers - V 0.4.29 / Build 25506897",
+      "title": "Dungeon Settlers - V 0.4.42 / Build 26953258",
       "uris": [],
-      "uploadDate": "2026-10-10T10:59:37Z",
-      "fileSize": "0.6 GB",
+      "uploadDate": "2026-12-25T07:58:19Z",
+      "fileSize": "0.9 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/dungeon-settlers\">Website with instructions for launching the game</a>"
     },
     {
@@ -4475,10 +4482,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/empires-of-the-undergrowth\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Empyrion - Galactic Survival - V 1.20.1 / Build 25982825",
+      "title": "Empyrion - Galactic Survival - V 1.21 5264 / Build 27464364",
       "uris": [],
-      "uploadDate": "2026-11-29T01:00:00Z",
-      "fileSize": "13.2 GB",
+      "uploadDate": "2026-12-25T09:32:06Z",
+      "fileSize": "12.6 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/empyrion-galactic-survival\">Website with instructions for launching the game</a>"
     },
     {
@@ -6274,10 +6281,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/gunman-contracts-stand-alone\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Gunner, HEAT, PC! - V 20261130.1 / Build 27455958",
+      "title": "Gunner, HEAT, PC! - V 20261222 / Build 27455958",
       "uris": [],
-      "uploadDate": "2026-12-22T09:22:19Z",
-      "fileSize": "4.1 GB",
+      "uploadDate": "2026-12-25T08:54:50Z",
+      "fileSize": "4.3 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/gunner-heat-pc\">Website with instructions for launching the game</a>"
     },
     {
@@ -7261,10 +7268,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/job-simulator\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "John Carpenter's Toxic Commando - Build 26638374",
+      "title": "John Carpenter's Toxic Commando - Build 27314543",
       "uris": [],
-      "uploadDate": "2026-12-03T01:00:00Z",
-      "fileSize": "57 GB",
+      "uploadDate": "2026-12-25T08:41:48Z",
+      "fileSize": "57.3 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/john-carpenters-toxic-commando\">Website with instructions for launching the game</a>"
     },
     {
@@ -7646,10 +7653,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/koikatsu-party\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "KORRIDOR - V 1.0.16 / Build 27445243",
+      "title": "KORRIDOR - V 1.0.17 / Build 27661397",
       "uris": [],
-      "uploadDate": "2026-12-23T10:46:41Z",
-      "fileSize": "1.0 GB",
+      "uploadDate": "2026-12-25T09:03:48Z",
+      "fileSize": "1 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/korridor\">Website with instructions for launching the game</a>"
     },
     {
@@ -7786,9 +7793,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/left-4-dead-2\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Legend of Defenders - V 1.1.7 / Build 24996315",
+      "title": "Legend of Defenders - V 1.1.8 / Build 24996315",
       "uris": [],
-      "uploadDate": "2026-12-19T08:06:12Z",
+      "uploadDate": "2026-12-25T09:15:47Z",
       "fileSize": "0.6 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/legend-of-defenders\">Website with instructions for launching the game</a>"
     },
@@ -7947,9 +7954,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/lego-worlds\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Len's Island - V 1.2.1 / Build 20229486",
+      "title": "Len's Island - V 1.2.21 / Build 27443598",
       "uris": [],
-      "uploadDate": "2026-12-14T09:14:34Z",
+      "uploadDate": "2026-12-25T07:15:43Z",
       "fileSize": "2.3 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/len-s-island\">Website with instructions for launching the game</a>"
     },
@@ -8234,9 +8241,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/lost-bitcoin\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Lost Castle 2 - V 1.1.0.3_2 / Build 27500425",
+      "title": "Lost Castle 2 - V 1.1.0.4_8 / Build 27646781",
       "uris": [],
-      "uploadDate": "2026-12-19T07:24:48Z",
+      "uploadDate": "2026-12-25T07:45:33Z",
       "fileSize": "7.7 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/lost-castle-2\">Website with instructions for launching the game</a>"
     },
@@ -8913,9 +8920,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/mimesis\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Mimic Party - V 0.2.19 / Build 27338401",
+      "title": "Mimic Party - V 0.2.19 / Build 27594782",
       "uris": [],
-      "uploadDate": "2026-12-15T21:16:14Z",
+      "uploadDate": "2026-12-25T08:51:06Z",
       "fileSize": "0.5 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/mimic-party\">Website with instructions for launching the game</a>"
     },
@@ -9060,9 +9067,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/monkey-king-hero-is-back\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "MONOMOON - V 1.0.42 / Build 20661679",
+      "title": "MONOMOON - V 1.0.43 / Build 20661679",
       "uris": [],
-      "uploadDate": "2026-12-23T08:59:32Z",
+      "uploadDate": "2026-12-25T07:33:48Z",
       "fileSize": "0.4 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/monomoon\">Website with instructions for launching the game</a>"
     },
@@ -9354,10 +9361,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/my-winter-car\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Mycopunk - V 2.0.6 / Build 21902399",
+      "title": "Mycopunk - V 2.0.7 / Build 21902399",
       "uris": [],
-      "uploadDate": "2026-11-26T09:28:36Z",
-      "fileSize": "8.2 GB",
+      "uploadDate": "2026-12-25T06:57:42Z",
+      "fileSize": "8.3 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/mycopunk\">Website with instructions for launching the game</a>"
     },
     {
@@ -9676,9 +9683,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/no-asteroids\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "No, I'm not a Human - V 1.4.10 / Build 26406476",
+      "title": "No, I'm not a Human - V 1.4.11 / Build 26406476",
       "uris": [],
-      "uploadDate": "2026-12-21T06:30:09Z",
+      "uploadDate": "2026-12-25T07:34:05Z",
       "fileSize": "1.1 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/no-i-m-not-a-human\">Website with instructions for launching the game</a>"
     },
@@ -9800,6 +9807,13 @@
       "uploadDate": "2026-12-23T09:38:44Z",
       "fileSize": "0.3 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/nubbys-number-factory\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Nuclear Nightmare - V 8.3.8 / Build 27034785",
+      "uris": [],
+      "uploadDate": "2026-12-25T01:00:00Z",
+      "fileSize": "1.4 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/nuclear-nightmare\">Website with instructions for launching the game</a>"
     },
     {
       "title": "Nuclear Option - V 0.35.4 / Build 27455958",
@@ -10168,7 +10182,7 @@
     {
       "title": "Palworld - V 1.1.1.106792 / Build 27405241",
       "uris": [],
-      "uploadDate": "2026-12-24T10:19:26Z",
+      "uploadDate": "2026-12-25T09:24:20Z",
       "fileSize": "33.2 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/palworld\">Website with instructions for launching the game</a>"
     },
@@ -10348,10 +10362,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/pc-building-simulator-2\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "PC Store Together - V 1.5.0 / Build 26995653",
+      "title": "PC Store Together - V 1.6.0 / Build 27556823",
       "uris": [],
-      "uploadDate": "2026-12-23T05:58:14Z",
-      "fileSize": "2 GB",
+      "uploadDate": "2026-12-25T07:06:04Z",
+      "fileSize": "2.0 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/pc-store-together\">Website with instructions for launching the game</a>"
     },
     {
@@ -10614,9 +10628,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/poker-night-at-the-inventory\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Police Chief Simulator - V 4993 / Build 27594357",
+      "title": "Police Chief Simulator - V 5004 / Build 27596784",
       "uris": [],
-      "uploadDate": "2026-12-24T07:33:40Z",
+      "uploadDate": "2026-12-25T08:45:25Z",
       "fileSize": "16.3 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/police-chief-simulator\">Website with instructions for launching the game</a>"
     },
@@ -11846,16 +11860,16 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/scarlet-skips\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Scavland - V 0.9.12 / Build 27519915",
+      "title": "Scavland - V 0.9.23 / Build 27659626",
       "uris": [],
-      "uploadDate": "2026-12-22T06:44:55Z",
-      "fileSize": "0.7 GB",
+      "uploadDate": "2026-12-25T07:31:27Z",
+      "fileSize": "0.8 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/scavland\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Schedule I - V 0.4.7f12 / Build 24840601",
+      "title": "Schedule I - V 0.4.8f10 / Build 20229486",
       "uris": [],
-      "uploadDate": "2026-10-08T11:53:03Z",
+      "uploadDate": "2026-12-25T06:22:11Z",
       "fileSize": "2.2 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/schedule-i\">Website with instructions for launching the game</a>"
     },
@@ -12175,10 +12189,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/shreddead\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Shroom and Gloom - V 0.6.74 / Build 26484201",
+      "title": "Shroom and Gloom - V 0.7.7 / Build 27153490",
       "uris": [],
-      "uploadDate": "2026-11-12T09:04:21Z",
-      "fileSize": "1.2 GB",
+      "uploadDate": "2026-12-25T09:07:33Z",
+      "fileSize": "1.4 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/shroom-and-gloom\">Website with instructions for launching the game</a>"
     },
     {
@@ -12448,9 +12462,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/solar-expanse-space-exploration-manager\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Solarpunk - V 1.4.1-308710 / Build 20229486",
+      "title": "Solarpunk - V 1.4.2-308919 / Build 20229486",
       "uris": [],
-      "uploadDate": "2026-12-14T11:01:46Z",
+      "uploadDate": "2026-12-25T06:57:45Z",
       "fileSize": "1.1 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/solarpunk\">Website with instructions for launching the game</a>"
     },
@@ -12581,10 +12595,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/sons-of-the-forest\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Sort Them Ducks - Build 26995653",
+      "title": "Sort Them Ducks - Build 27556823",
       "uris": [],
-      "uploadDate": "2026-11-29T17:27:17Z",
-      "fileSize": "1.3 GB",
+      "uploadDate": "2026-12-25T09:32:16Z",
+      "fileSize": "1.4 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/sort-them-ducks\">Website with instructions for launching the game</a>"
     },
     {
@@ -12831,6 +12845,13 @@
       "uploadDate": "2026-12-17T08:32:37Z",
       "fileSize": "9.8 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/stage-tour\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Standard Procedures - V 1.0.8 / Build 25111602",
+      "uris": [],
+      "uploadDate": "2026-12-25T09:34:31Z",
+      "fileSize": "0.2 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/standard-procedures\">Website with instructions for launching the game</a>"
     },
     {
       "title": "Star Birds - V 0.4.4d / Build 17942654",
@@ -13288,10 +13309,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/sunset-overdrive\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Super Battle Golf - V 1.4.1-823 / Build 21719728",
+      "title": "Super Battle Golf - V 1.5.1-868 / Build 21719728",
       "uris": [],
-      "uploadDate": "2026-12-02T15:14:18Z",
-      "fileSize": "2.0 GB",
+      "uploadDate": "2026-12-25T09:06:45Z",
+      "fileSize": "2.8 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/super-battle-golf\">Website with instructions for launching the game</a>"
     },
     {
@@ -13428,10 +13449,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/surgeon-simulator-2\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "SurrounDead - V 0.8.0b / Build 25982825",
+      "title": "SurrounDead - V 0.8.0c / Build 27464364",
       "uris": [],
-      "uploadDate": "2026-11-20T05:22:03Z",
-      "fileSize": "1.6 GB",
+      "uploadDate": "2026-12-25T07:53:27Z",
+      "fileSize": "1.7 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/surroundead\">Website with instructions for launching the game</a>"
     },
     {
@@ -13449,9 +13470,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/survival-log\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "Survivalist: Invisible Strain - V 286 / Build 24880722",
+      "title": "Survivalist: Invisible Strain - V 40.1 / Build 27489737",
       "uris": [],
-      "uploadDate": "2026-09-04T11:31:18Z",
+      "uploadDate": "2026-12-25T08:43:35Z",
       "fileSize": "1.4 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/survivalist-invisible-strain\">Website with instructions for launching the game</a>"
     },
@@ -13841,10 +13862,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/the-battle-of-polytopia\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "The Binding of Isaac: Rebirth - V 1.9.7.20 / Build 26170951",
+      "title": "The Binding of Isaac: Rebirth - V 1.9.7.22 / Build 9302017",
       "uris": [],
-      "uploadDate": "2026-11-26T07:37:13Z",
-      "fileSize": "1.5 GB",
+      "uploadDate": "2026-12-25T07:08:27Z",
+      "fileSize": "1.7 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/the-binding-of-isaac-rebirth\">Website with instructions for launching the game</a>"
     },
     {
@@ -14492,10 +14513,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/the-scroll-of-taiwu-beyond-the-dome\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "The Séance of Blake Manor - V 1.1.209.610r / Build 20187436",
+      "title": "The Séance of Blake Manor - V 1.1.221.646r / Build 20187436",
       "uris": [],
-      "uploadDate": "2026-11-11T08:20:01Z",
-      "fileSize": "1.4 GB",
+      "uploadDate": "2026-12-25T08:02:32Z",
+      "fileSize": "1.6 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/the-seance-of-blake-manor\">Website with instructions for launching the game</a>"
     },
     {
@@ -15234,6 +15255,13 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/tricky-towers\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "Trine 4: The Nightmare Prince - V 1.1.0 / Build 27612946",
+      "uris": [],
+      "uploadDate": "2026-12-25T02:30:00Z",
+      "fileSize": "15.7 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/trine-4-the-nightmare-prince\">Website with instructions for launching the game</a>"
+    },
+    {
       "title": "Trine Enchanted Edition - V 2.13 / Build 21034868",
       "uris": [],
       "uploadDate": "2026-12-24T01:30:00Z",
@@ -15584,9 +15612,9 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/vertigo-2\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "VHOLUME - V 1.0.1.364 / Build 26571797",
+      "title": "VHOLUME - V 1.0.1.365 / Build 26571797",
       "uris": [],
-      "uploadDate": "2026-12-22T05:39:56Z",
+      "uploadDate": "2026-12-25T05:59:09Z",
       "fileSize": "5.4 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/vholume\">Website with instructions for launching the game</a>"
     },
@@ -15663,7 +15691,7 @@
     {
       "title": "Wallpaper Engine - V 2.9.74 / Build 27368038",
       "uris": [],
-      "uploadDate": "2026-12-23T13:40:43Z",
+      "uploadDate": "2026-12-25T09:34:53Z",
       "fileSize": "3.2 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/wallpaper-engine\">Website with instructions for launching the game</a>"
     },
@@ -15743,6 +15771,13 @@
       "uploadDate": "2026-12-10T10:45:55Z",
       "fileSize": "68.1 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/warhammer-40000-dawn-of-war-iv\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Warhammer 40,000: Gladius - Relics of War - V 1.19.3 / Build 3192355",
+      "uris": [],
+      "uploadDate": "2026-12-25T01:30:00Z",
+      "fileSize": "3.7 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/warhammer-40000-gladius-relics-of-war\">Website with instructions for launching the game</a>"
     },
     {
       "title": "Warhammer 40,000: Space Marine - V 1.0.165 / Build 22579715",
@@ -16144,6 +16179,13 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/wwe-2k19\">Website with instructions for launching the game</a>"
     },
     {
+      "title": "WWE 2K24 - V 1.25 / Build 16559263",
+      "uris": [],
+      "uploadDate": "2026-12-25T03:00:00Z",
+      "fileSize": "93.6 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/wwe-2k24\">Website with instructions for launching the game</a>"
+    },
+    {
       "title": "WWE 2K25 - V 1.29 / Build 20915020",
       "uris": [],
       "uploadDate": "2026-09-04T11:49:11Z",
@@ -16354,10 +16396,10 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/yunyun-syndrome-rhythm-psychosis\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "ZED ZONE - V 1.1.3 / Build 20229486",
+      "title": "ZED ZONE - V 1.1.4 / Build 20229486",
       "uris": [],
-      "uploadDate": "2026-12-23T10:33:26Z",
-      "fileSize": "0.6 GB",
+      "uploadDate": "2026-12-25T06:54:31Z",
+      "fileSize": "0.7 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/zed-zone\">Website with instructions for launching the game</a>"
     },
     {
@@ -16391,7 +16433,7 @@
     {
       "title": "ZERO Sievert - V 1.5.2 / Build 27464364",
       "uris": [],
-      "uploadDate": "2026-12-24T07:07:16Z",
+      "uploadDate": "2026-12-25T06:56:28Z",
       "fileSize": "1.4 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/zero-sievert\">Website with instructions for launching the game</a>"
     },
